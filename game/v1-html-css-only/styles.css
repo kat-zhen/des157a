@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #222222;
+    font-family: "Kulim Park";
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.8;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    padding-top: 30px;
+    font-family: "Just Me Again Down Here";
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #836363
+}
+
+body > p {
+    margin: 0 0 35px;
+    color: #837436;
+    font-size: 17px;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px 40px 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+#player1, #player2 {
+    width: 40%;
+    min-width: 220px;
+    padding: 20px;
+    background-color: #fff9df;
+    border: 2px dashed #fcf1bc;
+    border-radius: 8px;
+}
+
+#player1 h2, #player2 h2 {
+    margin: 0;
+    font-family: "Just Me Again Down Here";
+    font-size: 40px;
+    font-weight: 400;
+    color: #836363;
+}
+
+#player1 p, #player2 p {
+    margin: 5px;
+    font-size: 18px;
+    color: #837436;
+}
+
+#score1, #score2 {
+    font-size: 25px;
+    font-weight: 600;
+    color: #4ac4e3;
+}
+
+#game {
+    width: 100%;
+    margin-top: 15px;
+    padding: 30px;
+    background-color: #fff2b3;
+    border-radius: 8px;
+}
+
+#turn {
+    margin: 0 0 20px;
+    font-family: "Just Me Again Down Here";
+    font-size: 45px;
+    font-weight: 400;
+    color: #836363;
+}
+
+#dice {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+#duce img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+#game > p {
+    color: #837436;
+    font-size: 18px;
+}
+
+#turnScore {
+    font-size: 25px;
+    font-weight: 600;
+    color: #4ac4e3;
+}
+
+button {
+    margin: 10px 5px;
+    padding: 10px 24px;
+    border: 1px solid #fcf1bc;
+    border-radius: 0;
+    background-color: #f8f3d9;
+    color: #836363;
+    font-family: "Kulim Park";
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s, color 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background-color: #836363;
+    border-color: #836363;
+    color: #fcf1bc;
+}
+
+#message {
+    margin-top: 25px;
+    font-size: 17px;
+    color: #836363;
+}
