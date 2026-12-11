@@ -1,0 +1,391 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #dff5fb;
+    color: #222222;
+    font-family: "Kulim Park";
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+header {
+    text-align: center;
+    padding: 25px 20px 15px;
+    background-color: #fef9e4;
+}
+
+.madlib {
+    position: relative;
+    top: 10px;
+    margin: 0 0 10px;
+    font-family: "Just Me Again Down Here";
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    color: #837463;
+}
+
+h1 {
+    margin: 0;
+    font-family: "Just Me Again Down Here";
+    font-size: 60px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #836363;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: #836363;
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.story {
+    margin: 0 0 20px;
+    font-size: 18px;
+    line-height: 2;
+    text-align: center;
+}
+
+.blank-field {
+    display: inline-flex;
+    flex-direction: column;
+    vertical-align: middle;
+    align-items: center;
+    margin: 17 12px;
+    line-height: 1.2;
+}
+
+.blank-field label {
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-style: italic;
+    color: #4ac4e3;
+    text-align: center;
+}
+
+.blank-field input {
+    width: 120px;
+    max-width: 100%;
+    padding: 4px 2px;
+    border: none;
+    border-bottom: 1px solid #4ac4e3;
+    border-radius: 0;
+    outline: none;
+    background: transparent;
+    color: #222222;
+    font-family: "Kulim Park";
+    font-size: 18px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.blank-field input:focus {
+    border-bottom: 2px solid #4ac4e3;
+}
+
+.action {
+    margin: 35px 0;
+    text-align: center;
+}
+
+.submit-button, #tryAgain {
+    padding: 15px 34px;
+    border: none;
+    background-color: #836363;
+    color: #fcf1bc;
+    font-family: "Kulim Park";
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.submit-button:hover, #tryAgain:hover {
+    background-color: #fcf1bc;
+    color: #836363;
+    border: none;
+}
+
+.submit-button:focus-visible, #tryAgain:focus-visible, .blank-field input:focus-visible {
+    outline: 2px solid #299bb9;
+    outline-offset: 4px;
+}
+
+#result {
+    margin: 35px 0;
+    text-align: center;
+}
+
+#result h2 {
+    margin-bottom: 20px;
+    font-family: "Kulim Park";
+    font-size: 25px;
+    font-weight: 400;
+}
+
+#completedStory {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    padding: 25x;
+    background-color: fff9df;
+    border: 2px dashed #fcf1bc;
+    border-radius: 8px;
+    font-size: 18px;
+    line-height: 2.2;
+    text-align: center;
+    white-space: pre-line;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #666666;
+}
+
+.white-box {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    padding: 35px 45px;
+    background-color: #fefefe;
+    border-radius: 10px;
+}
+
+.word-help {
+    max-width: 450px;
+    background-color: #fef9e4;
+    margin: 50px auto 35px;
+    padding: 15px 20px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.5;
+    border: none
+}
+
+.word-help p {
+    margin: 0 0 12px;
+    padding-left: 0;
+    color: #4ac4e3;
+    text-align: center;
+}
+
+.word-help li strong {
+    color: #836363;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.word-help ul {
+    display: inline-block;
+    max-width: 100%;
+    margin: 0;
+    padding-left: 25px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.word-help li {
+    margin-bottom: 8px;
+}
+
+.pics {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+}
+
+.pics h1 {
+    margin: 0;
+   white-space: nowrap;
+}
+
+.title-image {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.tilted-utensils {
+    transform: rotate(15deg);
+}
+
+.tilted-egg {
+    width: 75px;
+    height: 75px;
+    transform: rotate(-150deg);
+}
+
+.fire {
+    position: fixed;
+    bottom: 0;
+    width: 300px;
+    height: auto;
+    z-index: 10;
+    pointer-events: none;
+    animation: flicker 1.5s infinite alternate;
+}
+
+.fire-left {
+    left: 0;
+}
+
+.fire-right {
+    right: -35px;
+}
+
+#result h2 {
+    font-family: "Just Me Again Down Here";
+    font-size: 40px;
+    color: #836363;
+    margin-bottom: 10px;
+    text-decoration: underline;
+    text-decoration-color: #fcf1bc;
+    text-decoration-thickness: 5px;
+    text-underline-offset: 8px;
+}
+
+#completedStory {
+    padding: 25px;
+    background-color: #fff9df;
+    border: 2px dashed #fcf1bc;
+    border-radius: 8px;
+    font-size: 18px;
+    line-height: 2;
+    text-align: center;
+}
+
+#tryAgain {
+    padding: 10px 24px;
+    background-color: #fcf1bc;
+    color: #836363;
+    border: 1 px solid #fcf1bc;
+    font-family: "Kulim Park";
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+@media (max-width: 600px) {
+   
+    header {
+        padding: 20px 10 px;
+    }
+
+    main {
+        padding: 20px 18px;
+    }
+
+
+    .pics {
+        gap: 5px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .title-image {
+        width: 38px;
+        height: 38px;
+    }
+
+    .intro {
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+    .story {
+        font-size: 16px;
+        line-height: 2;
+    }
+
+    .blank-field {
+        margin: 7px 3px;
+    }
+
+    .blank-field input {
+        width: 110px;
+    }
+
+    .blank-field label {
+        font-size: 13px;
+    }
+
+    #result h2 {
+        font-size: 32px;
+    }
+
+    .white-box {
+        padding: 20px 15px;
+    }
+
+    #completedStory {
+        padding: 18px;
+        font-size: 18px;
+        line-break: 2;
+    }
+
+    .word-help {
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    .word-help ul {
+        display: inline-block;
+    }
+
+    .fire {
+        width: 75px;
+        opacity: 0.7;
+    }
+}
+
+
+    .submit-button, #tryAgain {
+        transition: transform 0.2s;
+    }
+
+    .submit-button:hover, #tryAgain:hover {
+        transform: scale(1.05);
+    }
+    
+    header h1 {
+        animation: appear 1s ease;
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+
+    .fire {
+        animation: flicker 1s infinite alternate;
+    }
+
+    @keyframes flicker {
+        from {
+            transform: scale(0.90);
+        }
+        to {
+            transform: scale(1.05);
+        }
+    }
