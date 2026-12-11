@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 800px;
+    min-height: 750px;
+    margin: 0;
+    background-color: #ffffff;
+    color: #2b2b2b;
+    font-family: "Kulim Park", sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+header {
+    text-align: center;
+    padding: 15px;
+    background-color: #fff2b3;
+}
+
+h1 {
+    margin: 0;
+    font-family: "Just Me Again Down Here", cursive;
+    font-size: 70px;
+    color: #836363;
+    text-align: center;
+    letter-spacing: 4px;
+}
+
+.star {
+    color: #fff2b3;
+    -webkit-text-stroke: 1px #836363;
+    font-size: 70px;
+    vertical-align: middle;
+    margin: 0 15px;
+    display: inline-block;
+    animation: floating 2s ease-in-out infinite;
+
+}
+
+
+header p {
+    margin: 0;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 20px;
+    max-width: 1000px;
+    min-height: 500px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.player {
+    padding: 15px;
+    text-align: center;
+    border: 2px dashed #e8dca9;
+    border-radius: 15px;
+}
+
+#player1 {
+     background-color: #fff9df;
+}
+
+#player2 {
+     background-color: #fff9df;
+}
+
+.player h2 {
+    margin-top: 0;
+    color: #836363;
+    font-family: "Just Me Again Down Here", cursive;
+    font-size: 32px;
+}
+
+.player span {
+    color: #4ac4e3;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+#score1, #score2 {
+    color: #4ac4e3;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+#status1, #status2 {
+    color: #836363;
+    font-style: italic;
+}
+
+.yourturn {
+    color: #4ac4e3;
+}
+
+#status1.yourturn, #status2.yourturn {
+    color: #4ac4e3;
+}
+
+.player.active {
+    border: 2px solid #4ac4e3;
+}
+
+#game {
+    grid-column: 1 / 3;
+    padding: 20px;
+    text-align: center;
+    background-color: #fff9df;
+    border-radius: 15px;
+}   
+
+#turn {
+    color: #2b2b2b;
+    font-family: "Kulim Park", sans-serif;
+    font-size: 36px;
+}
+
+#dice {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+#dice img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+#game p {
+    margin: 10px;
+}
+
+#rollTotal, #turnScore {
+    color: #4ac4e3;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+button {
+    margin: 8px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4ac4e3;
+    color: #fff9df;
+    font-family: "Kulim Park", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #836363;
+    transform: scale(1.1);
+    color: #fff9df;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#newGame {
+    background-color: #836363;
+    color: #fff2b3;
+    margin-top: 20px;
+}
+
+#newGame:hover {
+    background-color: #4ac4e3;
+    color: #836363;
+}
+
+#message {
+    font-style: italic;
+    min-height: 25px;
+    color: #836363;
+    font-weight: 500;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+}
+
+footer a {
+    color: #4ac4e3;
+}
+
+#sources {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: 35px auto;
+}
+
+#sources section {
+    padding: 20px;
+    background-color: #fff9df;
+    border: 2px dashed #e8dca9;
+    border-radius: 15px;
+}
+
+#sources h2 {
+    color: #836363;
+    font-family: "Just Me Again Down Here", cursive;
+    font-size: 30px;
+}
+
+#sources a {
+    color: #4ac4e3;
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@media (max-height: 750px) {
+    
+    main {
+        margin-top: 15px;
+        min-height: 430px;
+    }
+
+    #game {
+        padding: 10px;
+    }
+
+    #dice img {
+        width: 75px;
+        height: 75px;
+    }
+}

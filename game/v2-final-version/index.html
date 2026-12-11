@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game On!</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+     <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Just+Me+Again+Down+Here&family=Kulim+Park:ital,wght@0,200;0,300;0,400;0,600;0,700;1,200;1,300;1,400;1,600;1,700&family=Libre+Baskerville:ital,wght@1,500&family=Outfit:wght@300&display=swap" rel="stylesheet">
+
+     <link href="styles.css" rel="stylesheet">
+     <script src="script.js" defer></script>
+</head> 
+
+<body>
+
+    <h1>
+        <span class="star">⭑ ⭑ ⭑</span>
+        Game of Pig
+        <span class="star">⭑ ⭑ ⭑</span>
+    </h1>
+
+    <p>The first player to reach 30 points wins!</p>
+
+    <main>
+
+        <section id="player1">
+            <h2>Player 1</h2>
+            <p>Score: <span id="score1">0</span></p>
+            <p id="status1">Ready to play</p>
+        </section>
+
+          <section id="player2">
+            <h2>Player 2</h2>
+            <p>Score: <span id="score2">0</span></p>
+            <p id="status2">Ready to play</p>
+        </section>
+
+         <section id="game">
+            <h2 id="turn">Player 1's Turn</h2>
+            <div id="dice">
+                <img id="dice1" src="images/dice1.png" alt="first dice">
+                <img id="dice2" src="images/dice2.png" alt="second dice">
+            </div>
+
+            <p>Roll Total: <span id="rollTotal">-</span></p>
+            <p>Current Turn Score: <span id="turnScore">0</span></p>
+
+            <div id="buttons">
+            <button id="roll">Roll Dice</button>
+            <button id="pass">End Turn</button>
+            </div><div></div>
+
+            <p id="message">Press "Roll Dice" to begin!</p>
+
+            <button id="newGame">New Game</button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Game On! | <a href="sources.html">Sound Sources</a></p>
+    </footer>
+
+    <audio id="rollSound" src="audio/rolling-dice.mp3"></audio>
+    <audio id="turnSound" src="audio/points.mp3"></audio>
+    <audio id="winSound" src="audio/winning.mp3"></audio>
+
+</body>
+</html>
