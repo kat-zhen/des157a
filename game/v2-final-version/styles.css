@@ -61,6 +61,13 @@ main {
     text-align: center;
     border: 2px dashed #e8dca9;
     border-radius: 15px;
+    transition: 0.4s;
+}
+
+.player.active {
+    border: 2px solid #4ac4e3;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px #e8dca9;
 }
 
 #player1 {
@@ -101,10 +108,6 @@ main {
 
 #status1.yourturn, #status2.yourturn {
     color: #4ac4e3;
-}
-
-.player.active {
-    border: 2px solid #4ac4e3;
 }
 
 #game {
@@ -236,19 +239,79 @@ footer a {
     }
 }
 
-@media (max-height: 750px) {
-    
-    main {
-        margin-top: 15px;
-        min-height: 430px;
+/* mobile */
+
+@media (max-width: 600px) {
+    body {
+        min-width: 0;
+        min-height: 100vh;
+        font-size: 15px;
     }
 
-    #game {
+    header {
+        padding: 15px 5px;
+    }
+
+    h1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 48px;
+        letter-spacing: 2px;
+    }
+
+    .star {
+        font-size: 35px;
+        margin: 0 5px;
+        line-height: 1.2;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        min-height: 0;
+        margin: 15px;
+        padding: 5px;
+    }
+
+    .player {
         padding: 10px;
     }
 
+    .player h2 {
+        font-size: 28px;
+        margin-bottom: 0;
+    }
+
+    #game {
+        padding: 15px 10px;
+    }
+
+    #turn {
+        font-size: 27px;
+    }
+
+    #dice {
+        gap: 20px;
+    }
+
     #dice img {
-        width: 75px;
-        height: 75px;
+        width: 65px;
+        height: 65px;
+    }
+
+    #rollTotal, #turnScore {
+        font-size: 20px;
+    }
+
+    button {
+        padding: 10px 15px;
+        font-size: 15px;
+    }
+
+    #sources {
+        margin: 15px;
+        padding: 5px;
     }
 }
